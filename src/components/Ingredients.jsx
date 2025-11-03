@@ -4,7 +4,7 @@ export default function Ingredients(props) {
             {x}
         </li>
     ));
-    
+
     return (
         <>
             {props.ingredients.length > 0 && (
@@ -22,7 +22,10 @@ export default function Ingredients(props) {
                                     ingredients.
                                 </p>
                             </div>
-                            <button className="ready-button">
+                            <button
+                                className="ready-button"
+                                onClick={props.getRecipe}
+                            >
                                 Get a recipe
                             </button>
                         </div>
